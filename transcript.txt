@@ -1,0 +1,851 @@
+[00:00] Hey guys, hope you're well. Hello. First
+[00:02] off from the as you can see from the
+[00:04] background from the molds. If you keep
+[00:06] your eye on that background, there was
+[00:08] actually some dolphins out in the the
+[00:11] darker area this morning that I was I
+[00:14] was watching. Anyway, today we're going
+[00:16] to be going over some AI workflows. I'll
+[00:19] be doing actually just I keep getting
+[00:21] accused of using fake background. So,
+[00:23] just for the sake of it, I'm going to
+[00:26] come out here on the netting to show
+[00:28] that [laughter]
+[00:30] I do actually live this life despite
+[00:33] what some people might think. We're
+[00:36] going to be going over some AI workflows
+[00:39] that I've I've been using for advanced
+[00:42] use of codecs, clawed code. if people
+[00:46] are using cursor like this doesn't
+[00:48] really doesn't really apply but it might
+[00:51] kind of show you like some ways of like
+[00:53] transitioning into the these more more
+[00:55] advanced workflows. So for full
+[00:57] transparency
+[00:59] I have a $200 subscription of GPT Pro
+[01:06] GPT 5.2 high reasoning is my favorite
+[01:11] model by a long way. I know that the
+[01:14] industry is obsessed with with clawed
+[01:16] code and I think partly people a lot of
+[01:19] YouTubers just talk about it cuz that's
+[01:21] where the search traffic is and it's
+[01:23] like a self- fueling file. Fire. I've
+[01:25] been working with these tools every
+[01:27] single day I think for o over a year
+[01:29] now. GPT 5.2 it is just so much better
+[01:34] at programming than than Opus. And I was
+[01:37] an Opus fan. I also have still have a
+[01:40] $100 subscription on the Claude Code Pro
+[01:43] plan. I think it is one below the max,
+[01:45] but you know, previously I was on the
+[01:47] the max plan back when Opus 4.5 was was
+[01:50] there. But Codeex is the CLI tool of
+[01:54] GPT, right? So again, just not to be
+[01:58] confused because they they've named like
+[02:00] three different products called Codeex.
+[02:01] It's terrible branding by OpenAI. They
+[02:04] have codeex the command line interface
+[02:07] as in equivalent to clawed code then
+[02:10] they've got codeex cloud just to for
+[02:13] transparency whenever I'm talking about
+[02:14] codeex I am simply referring to the the
+[02:17] CLI their alternative to clawed code
+[02:21] right and it just shows how badly
+[02:22] they've done this I actually have to
+[02:24] explain all of this at the start of the
+[02:25] video the only model that I use for
+[02:29] writing code is GPT 5.2 to in high
+[02:32] reasoning. I have subscriptions to GPT
+[02:35] to Claude and to Gemini and I've tried
+[02:38] all of them and I do continuously get
+[02:40] like a fear of missing out when people
+[02:42] are always talking about Claude code and
+[02:44] whenever I go back to them I run a lot
+[02:46] of experiments of them in direct
+[02:48] comparison. The only time that Claude
+[02:52] code ever beats GPT 5.2 do is maybe on
+[02:56] UI design
+[02:58] accuracy, quality of code, following of
+[03:01] instructions, just generally working
+[03:03] with an agent like
+[03:07] GPT 5.2 high reasoning wins by an
+[03:10] absolute mile. Codeex as in the model I
+[03:13] I'm not a fan of, but GPT 5.2 in my
+[03:16] opinion is the perfect model by a long
+[03:19] way. In comparison of the different
+[03:21] models, I find that working with Opus,
+[03:24] it's fast and because it does a lot of
+[03:27] parallel tool calling and things like
+[03:29] this, it makes it feel a lot faster than
+[03:31] GPT does. But I find Opus is like
+[03:34] working with an intern who's very
+[03:37] enthusiastic, wants to solve the problem
+[03:39] for you, is quite proactive, but kind of
+[03:42] makes a mess whilst doing so,
+[03:44] particularly on larger code bases. And
+[03:47] due to the limited context window, the
+[03:50] performance drops quite drastically. I'm
+[03:53] I I this is like an unbiased opinion.
+[03:56] I've got nothing against Opus. I I used
+[03:58] to love Opus 4 4.5 when it first came
+[04:01] out and I thought it was unbelievable,
+[04:02] but GPT gen genuinely has just overtaken
+[04:05] them. So Opus feels like an intern. It
+[04:08] will eventually solve the problem, but
+[04:10] it will make a mess make a big mess
+[04:12] whilst doing so. files all over the
+[04:14] place, different test scripts or like
+[04:16] not following instructions. Exactly.
+[04:18] Hallucinating more. GPT 5.2 is like a
+[04:23] bit pessimistic I find and maybe that's
+[04:26] why people don't like the personality
+[04:27] aspect of it. But it will measure twice,
+[04:31] find exactly what it needs to do and cut
+[04:33] once. And it's very good at keeping
+[04:36] context of the bigger picture in mind.
+[04:39] So the changes it makes, it won't break
+[04:41] other areas of your application. So I'm
+[04:45] just to give some context as well, my
+[04:47] current main focus is making a billion
+[04:50] dollars with an AI only team of
+[04:52] investors and I'm doing this through
+[04:54] scraping Reddit. I've like come out of
+[04:56] retirement to bas basically focus on
+[04:58] this. So I'm basically building like an
+[05:01] AI only hedge fund or or at least
+[05:04] attempting to and it's just quite an
+[05:06] interesting project. And then the
+[05:07] purpose of a billion dollars, it's just
+[05:09] a way of kind of measuring things. It's
+[05:11] not for anything else. It's just
+[05:13] something to motivate me a little bit.
+[05:15] So given what I like this is using real
+[05:18] money, making real investments,
+[05:22] GPT 5.2 again, like Claude just kind of
+[05:25] makes a mess and I I don't want it being
+[05:28] involved in anything related to real
+[05:30] money. Only thing that I use Opus for is
+[05:34] every week I kind of do a comparison
+[05:36] between GPT 5.2 and and Opus just to
+[05:39] make sure I'm not missing out on
+[05:40] anything. I do use Opus in OpenClaw
+[05:43] actually by the way as like a personal
+[05:44] assistant. But again talking
+[05:46] specifically about programming,
+[05:48] I would encourage all of you to just try
+[05:51] out GPT 5.2 high reasoning through the
+[05:54] codeex CLI.
+[05:57] It also hallucinates a lot less as well.
+[05:59] Right. claw code verse codecs that stuff
+[06:01] my current AI workflow and just about
+[06:03] the environment like I work entirely
+[06:05] from GitHub work trees now you can ask
+[06:08] you know GPT or Opus or whatever you
+[06:10] want what are GitHub work trees but that
+[06:11] is the environment that I work from so
+[06:14] that you can run multiple agents in
+[06:15] parallel which is how I'm able to to
+[06:17] build things out so quickly and the
+[06:19] these are the only apps that I use at
+[06:21] the moment by the way Safari I've gone
+[06:22] back to from Zed and from Arc I've come
+[06:25] full circle and ended up coming back to
+[06:27] Safari and actually really liking it. I
+[06:29] use Warp as my terminal manager for
+[06:32] managing well, it's got AI built in into
+[06:35] the terminal. And then finally, Codeex
+[06:38] here. This is the actual app. So, for
+[06:40] anyone who isn't that technical, this
+[06:42] may actually be a really good tool for
+[06:44] you. I prefer to run them myself in the
+[06:46] terminal and have a little bit more
+[06:48] control. But for anyone who isn't that
+[06:50] technical, this is actually a really
+[06:52] powerful app and they're very actively
+[06:54] developing this cuz I just updated this
+[06:56] this morning and it's now 12:30 in the
+[06:59] afternoon and they've already got
+[07:01] another update out. But I'm not going to
+[07:04] go through this because I'm not using
+[07:05] it. If you kind of look at something
+[07:07] like this and it's a bit intimidating, I
+[07:10] would say that this codeex application
+[07:11] is like a really good in between in
+[07:14] terms of being a big step up from cursor
+[07:17] and the capabilities there. You're using
+[07:20] a direct openai product. So you also get
+[07:23] they've currently got an offer on of
+[07:25] like 2x usage limits if you use their
+[07:28] products directly. So you'll get a lot
+[07:30] more value for money than you do out of
+[07:32] cursor. And I just find generally that
+[07:34] using the products directly are a lot
+[07:37] more kind of powerful than using
+[07:40] variations like through cursor or
+[07:42] through the these other tools. So that
+[07:43] is what I would encourage you to look at
+[07:45] this. I have been playing around with it
+[07:47] but again I prefer my main workflow. So
+[07:50] just to give you like this is my current
+[07:52] workflow by the way. There's been a ton
+[07:55] of iterations on this over the past kind
+[07:58] of 5 to 6 months and it's subject to
+[08:00] more iterations like I do constantly
+[08:02] change and improve the workflow but
+[08:05] again just from like a high level I'll
+[08:06] go into this in detail in just a second
+[08:08] but I have an idea to build something
+[08:11] you know I want to build a dashboard I
+[08:13] want to build whatever I'll go through a
+[08:14] real world example in the actual
+[08:16] terminal in a second I have a template
+[08:18] for a product requirements document and
+[08:21] requirements clarity so I'm very a big
+[08:24] believer in like this specd driven
+[08:26] development. So this is the only process
+[08:29] that I'm actually involved in. This is
+[08:31] where I'll speak to an AI agent. We go
+[08:33] through 10 rounds of questions to
+[08:35] basically really clarify what is it that
+[08:38] I actually want to be built? How is it
+[08:40] going to be used? What are my expected
+[08:41] features? And it will kind of
+[08:43] interactively ask me all this stuff. So
+[08:46] it's got 100% clarity on what I want to
+[08:48] be built. Because the biggest waste of
+[08:51] time is if you don't do this and you
+[08:53] know the AI misinterprets what you want.
+[08:56] You start going in the completely wrong
+[08:57] direction. Your code's been changed. You
+[08:59] then need to clean everything up. You
+[09:01] miss stuff. You end up wasting a load of
+[09:03] tokens on things. You've wasted a load
+[09:05] of time. And like again, this is talking
+[09:08] from experience because I've been over
+[09:10] this workflow so many times. So building
+[09:13] a really detailed and comprehensive
+[09:17] spec of what you want to be built even
+[09:20] like o over giving on details of what
+[09:23] you want to be built running through
+[09:25] this workflow with this one agent who
+[09:28] will then translate this into multiple
+[09:30] separate different GitHub issues. By the
+[09:32] way, I work entirely from from GitHub
+[09:35] issues. So everything gets written up as
+[09:37] GitHub issues over the command line
+[09:39] interface and then I I mean I actually
+[09:43] assign them to an implementation agent
+[09:46] who then launches sub agent. So it will
+[09:48] launch a dev agent. Once dev agent says
+[09:51] he's done and everything's satisfied, it
+[09:53] gets launched to a separate QA agent.
+[09:55] The reason that I like to do this is
+[09:57] because they all have different context
+[09:59] windows and I actually get them to
+[10:02] attack each other's work. If the dev
+[10:04] agent has done the implementation and he
+[10:06] says it's done and then you ask him to
+[10:08] run like a QA workflow against it, he's
+[10:11] biased. He's going to say that it's all
+[10:13] done. In actual fact, there's a high
+[10:15] chance that he isn't. So dev agent
+[10:17] finishes his work. The QA agent is then
+[10:20] launched. Again, a separate agent,
+[10:22] completely fresh context window, no past
+[10:24] history of what's going on, and he's
+[10:26] given a very long, first off, he checks
+[10:28] the GitHub issue for the requirements,
+[10:30] the acceptance criteria, everything that
+[10:32] we're expecting. He can read the epic
+[10:34] that was created and he then goes
+[10:37] through and does endto-end tests. Does
+[10:39] code checks as in making sure the code
+[10:41] is running very efficiently that it's
+[10:44] not kind of bloated or overengineered.
+[10:46] Verifies that all tests are passing.
+[10:48] Verifies that there's no unnecessary
+[10:50] changes. But the most important thing is
+[10:52] like the endto-end testing because often
+[10:54] I find that they try not to actually do
+[10:56] endto-end testing in like a real world
+[10:59] environment. But I'm very specific about
+[11:01] if we make a change on Air Table or we
+[11:03] make a script, you need to run it and
+[11:05] you need to prove to me that it's
+[11:07] actually working and you need to
+[11:08] actually show that proof on like a
+[11:11] GitHub issue or something like that.
+[11:13] Often it will fail and so then the QA
+[11:17] agent kind of gives a report of feedback
+[11:19] and that automatically gets passed back
+[11:21] to the dev agent for him to then go and
+[11:23] make those changes. fix passed back. New
+[11:25] Q agent is spun up. Runs all the same
+[11:27] checks again. Did was everything fixed?
+[11:30] Is he happy with it? It gets passed to
+[11:32] the merge agent whose job is to do we
+[11:34] have AI code reviews. So I'm using
+[11:36] cubic.dev and code rabbit which are like
+[11:39] AI reviews. I'm also using another it's
+[11:41] a linting tool. I think it was called
+[11:43] rough ruf. The merge agent also updates
+[11:46] the relevant doc. So if the changes that
+[11:48] we've made, if that needs to be
+[11:50] reflected in our documentation as well,
+[11:52] it's also the responsibility of the
+[11:53] merge agent to do that before he merges
+[11:55] that branch into the main branch on
+[11:57] GitHub. This process is all done
+[12:01] automatically. I'm kind of listing off
+[12:03] the workflow for you, but it's all done
+[12:05] with one command that I'll show you in a
+[12:07] second. So the only process that I'm
+[12:08] actually involved in is up here in the
+[12:11] product requirements document which is
+[12:13] why it's so important that this is like
+[12:15] really detailed and really comprehensive
+[12:17] because after that it's getting
+[12:19] implemented the QA agent verifies that
+[12:21] we've built what we want and then it's
+[12:22] getting put in into the main branch to
+[12:24] be ran. So I know some people are going
+[12:25] to say like I think anyone from a more
+[12:27] traditional programming background is
+[12:29] going to be very anti this but again I'm
+[12:31] just kind of trying it out and so far
+[12:32] it's been working and I like it. So
+[12:34] yeah, update docs, close the issue, and
+[12:36] everything's been merged. So that is my
+[12:38] current development workflow. So just to
+[12:40] show you how this actually works as a
+[12:42] real example, I'll make a new warp
+[12:44] window. We run the shortcut PRD.
+[12:48] And this is going to run my workflow. So
+[12:50] you can see the prompt here. You are a
+[12:52] PRD epic agent as part of an AI only
+[12:55] engineering team. I'm not going to read
+[12:57] all this out to you, but I can put it in
+[12:58] the description if it's useful to
+[12:59] people. You can take what you like and
+[13:01] remove what you don't. So the main point
+[13:02] here is its job is to get us to above 90
+[13:06] clarity which is like a kind of score
+[13:08] that I've come up with. And the way that
+[13:11] it does that is it does rounds of
+[13:12] questioning to gather information from
+[13:15] me on what I want to be built, how I
+[13:17] want it to be built, expected behavior,
+[13:19] how it's going to be used, exactly what
+[13:21] I want it to do, and it's then going to
+[13:23] translate that into requirements and
+[13:25] issues which as we showed as part of the
+[13:27] previous workflow. It then gets passed
+[13:29] on to these dev agents and they handle
+[13:31] the implementation.
+[13:33] So the way it also does this because
+[13:36] that I like it to do is also I tell it
+[13:38] to talk to me in extremely plain and
+[13:41] clear English. I have this written all
+[13:43] over my prompting because I don't like
+[13:45] it when it is kind of ambiguous and
+[13:47] isn't clear in its writing. I want it to
+[13:49] be incredibly clear. Right now it's
+[13:51] reading over our engineering docs. You
+[13:54] can see it's doing all of that down
+[13:55] here. And it's basically going to work
+[13:58] with me in this workflow. So it asks me
+[14:01] a question. It makes three suggestions
+[14:04] on approaches of doing this and it gives
+[14:07] its recommended option. Of course, I can
+[14:09] also just reply to it saying no, I want
+[14:11] it done in a different way if it's
+[14:13] misinterpreted something. But this makes
+[14:15] the workflow so much faster as you'll
+[14:17] see in a minute when it makes its
+[14:19] suggestions. I can just write 1 A, 2 B,
+[14:22] 3 C, 4. No, don't do that. Do this.
+[14:26] Right? And it makes it so much quicker
+[14:28] for me to be able to kind of work with
+[14:30] this agent. And again, this is what I
+[14:31] mean about GPT as well. It's going to
+[14:33] spend a long time reading through all
+[14:35] the docs and understanding everything,
+[14:36] which makes everything so much better.
+[14:38] So, you can see an example here. Right
+[14:40] now, the clarity is very low because it
+[14:42] doesn't even know what we're doing. And
+[14:43] it's asking what are we going to be
+[14:45] doing. So, I can say I want to build
+[14:48] some charts in our dashboard to give us
+[14:52] a broad overview of the current market
+[14:57] fundamentals. As I mentioned already,
+[14:58] I'm building out like an investing tool.
+[15:01] So, this is quite it's purposefully very
+[15:04] broad. So, like there's no specifics of
+[15:06] like what I actually want it to do. So,
+[15:08] as part of this workflow, it's going to
+[15:10] have to ask me or make suggestions on
+[15:13] specifically what type of charts do I
+[15:15] want? What do I want to be tracking? If
+[15:17] I don't know, it can make suggestions
+[15:19] for me on what it thinks is a good
+[15:21] option. So the whole point of this is if
+[15:23] I'm not specific in what I want, this is
+[15:26] kind of like a brainstorming exercise
+[15:28] where we actually go through everything
+[15:30] together, really hash out the details
+[15:32] very very specifically of what is it I
+[15:34] want, what am I, what is the expected
+[15:36] behavior, and then it's going to
+[15:38] translate that into a load of issues.
+[15:40] I'll show you how it looks in a second,
+[15:41] but again, like it it will translate
+[15:43] that into maybe like three or five
+[15:45] issues that I can then assign to
+[15:46] different dev agents. They then get
+[15:48] added in here. And then the next stage
+[15:51] would be let's say that this issue has
+[15:54] been planned. So this is issue 1237.
+[15:58] I can come in here and I'll just type
+[16:00] impl 1237.pl
+[16:03] is just short for implement. These are
+[16:05] just different shortcuts that I've
+[16:06] basically made using ZSHRC. Here you can
+[16:09] see my prompt. You are the
+[16:10] implementation orchestrator on GitHub
+[16:12] issue 1237. So this is automatically
+[16:15] going to set up a work tree which you
+[16:17] can see it's done. It's made branch 1 2
+[16:19] 37 up here and it is going to say you
+[16:25] must use this skill GitHub orchestrator
+[16:27] which is basically just a set of
+[16:28] instructions which I can actually open
+[16:31] for you here where it says you are the
+[16:33] orchestrator. Your job is to basically
+[16:36] just to manage the workflow that I
+[16:38] specified for you up here. So first it
+[16:40] will launch the dev agent which you can
+[16:41] see launch github issue dev agent you
+[16:44] don't do any work yourself um understand
+[16:47] the issue everything like that launch
+[16:49] the dev sub aent wait for that wait for
+[16:52] the dev sub aent to finish then launch
+[16:54] the QA sub aent he runs the checks then
+[16:56] you pass the feedback back to the dev
+[16:58] agent or you can iterate over it the
+[17:01] iteration part of the flow is written
+[17:03] here so it basically goes in that loop
+[17:05] QA dev QA dev until the QA agent passes
+[17:08] everything and then it goes ahead to the
+[17:11] merge sub agent. So because codecs have
+[17:14] now added in the ability to have sub
+[17:16] aents which they didn't have previously,
+[17:18] this is all now handled with one
+[17:20] command. Whereas previously I actually
+[17:22] used to do this. So it would be dev
+[17:24] 1237. Then I would have to spend about
+[17:26] 20 minutes waiting for that to finish.
+[17:28] Then I would do QA1237.
+[17:31] And then once QA if QA failed, I would
+[17:33] have to copy the response back up here.
+[17:36] And then eventually when QA passes and I
+[17:39] would iterate over both of those then I
+[17:40] would finally do merge 1237. So it's not
+[17:43] like you need to do one agent at a time.
+[17:45] I can have like 20 dev agents running
+[17:47] which is exactly what I do. But now
+[17:50] everything can just be handled because
+[17:52] Codeex has now added in the ability to
+[17:54] have sub agents. It can all be handled
+[17:57] just simply by running IMPL which again
+[18:00] I've made that up. So it's not going to
+[18:01] be baked in on your machine. You
+[18:02] actually have to set it up. If you want
+[18:04] to set it up, you can just use warp and
+[18:06] you can say, can you set up Zshrc
+[18:10] to run impl
+[18:13] issue number
+[18:16] and create a work tree and pull in the
+[18:20] issue and launch codeex over the CLI and
+[18:24] then warp will just go ahead and and set
+[18:27] that up on your machine for you. But
+[18:30] also for any of you that were wanting to
+[18:32] set up OpenClaw, if you struggled with
+[18:34] it, you can literally just tell it. The
+[18:36] only thing by the way of this impl when
+[18:39] you run like agents with sub agents on
+[18:43] codecs, it does generally tend to spike
+[18:45] CPU. I'm on like a M4 MacBook Pro here
+[18:49] and the only time I'll ever see CPU go
+[18:52] up to 100% is if I'm running a load of
+[18:55] these workflows. Maybe like five or 10
+[18:58] implementation agents where they're
+[19:00] launching sub agents will push CPU up to
+[19:03] about 100%. The thing that's very
+[19:05] interesting though, I'm not exactly sure
+[19:07] why, but if you don't have it launching
+[19:09] sub agents and I just launch directly
+[19:11] work on this issue, I can run about 40
+[19:13] or 50 different agents at the same time,
+[19:16] which was some of the things I was
+[19:17] showing on my Instagram before without
+[19:19] having any type of
+[19:23] CPU problems. So yeah, that is basically
+[19:26] like my dev workflow. So again,
+[19:27] everything from like this is the only
+[19:30] part of the process and this is like a
+[19:32] take on spec driven development that
+[19:34] I've kind of iterated over, but this
+[19:36] entire workflow is completely automated.
+[19:39] Technically, you could also have the PRD
+[19:41] agent actually implement all of this as
+[19:43] well, but I do like to have a little bit
+[19:45] more control of what gets launched and
+[19:47] when.
+[19:49] Next up, I'm going to move over to my
+[19:51] red team. This is my other like favorite
+[19:55] thing to set up. I'm just going to get
+[19:56] an official definition for you. A red
+[19:58] team is an independent authorized group
+[20:01] that kind of attacks your system. What I
+[20:03] do is I tell the main agent,
+[20:06] you are an external consultant. You're a
+[20:09] team of external AI agents that have
+[20:11] been hired to investigate and attack our
+[20:14] system to look for bugs in the code,
+[20:16] flaws in logic, things that aren't
+[20:18] running as expected. It could be
+[20:20] security vulnerabilities. It could be
+[20:22] overengineering of things that need to
+[20:24] be simplified. The very important thing
+[20:26] is to tell them your job is not to agree
+[20:29] with things. You are external
+[20:31] consultants. You're here to play devil's
+[20:33] advocate and attack our system to show
+[20:36] us the weaknesses and deliver a better
+[20:38] outcome. So you would tell like the main
+[20:41] agent again for the sake of it I'll just
+[20:43] say so we launch codeex. This is
+[20:45] probably the only thing that I would
+[20:47] actually look to put codeex in. I would
+[20:49] do very high, extra high instead of just
+[20:52] high reasoning and it's going to throw
+[20:54] even more tokens at this. By the way,
+[20:56] now is a really great time to do this
+[20:57] because as I mentioned, Codeex has a 2x
+[21:00] limit on usage. So, you can just chuck a
+[21:02] ton of compute at this. You are in
+[21:05] charge of a team of external red team
+[21:08] auditors. Your job is to attack our code
+[21:13] for flaws, bugs in logic, overengineered
+[21:19] areas of the app that can be simplified
+[21:23] and like security vulnerabilities I'll
+[21:26] probably do separately. So again, I like
+[21:27] to keep these really isolated. So this I
+[21:30] would do more on like a kind of code
+[21:32] quality. And again, as I mentioned,
+[21:33] we're making like financial decisions.
+[21:35] So it's really important that everything
+[21:37] runs kind of flawlessly. I want
+[21:41] to design 10 to sorry to write 10
+[21:46] isolated GitHub issues that will be
+[21:50] assigned to your team of red team
+[21:54] agents. You are external consultants
+[22:00] to look for flaws and weaknesses. you
+[22:06] can use MCP and
+[22:09] run real world tests. So it's very
+[22:12] important to give you that to to give
+[22:14] them kind of that permission that they
+[22:15] they've got like full autonomy not to
+[22:18] make changes but they can can kind of
+[22:20] write write their own test. So again
+[22:22] it's probably going to because it's in
+[22:23] high reasoning he he's probably going to
+[22:24] want about 10 minutes to come back with
+[22:26] stuff but that would basically come back
+[22:28] with 10 issues. I'll see if I can find
+[22:30] an example of one. Now,
+[22:34] if we come into red team, this is an
+[22:36] epic for example, and these are a load
+[22:38] of different investigations that got
+[22:40] made. So, it's saying run a truth table
+[22:43] and then this is an example of the
+[22:45] report that actually came back. So,
+[22:49] again, just to kind of go into my
+[22:50] workflow, the project manager that we
+[22:52] just set up, he'll come up with a load
+[22:55] of instructions of what he wants the
+[22:57] agents to do. And then in parallel we
+[22:59] can just kind of come across like this
+[23:01] and just set up.
+[23:05] And then I just have the shortcut like
+[23:09] investigate 1237 for example.
+[23:12] Investigate
+[23:14] 1238 or whatever the issues numbers are.
+[23:17] And that will just go ahead and launch a
+[23:19] load of agents to go and run
+[23:21] investigations. Again it will make a
+[23:22] work tree. That agent will then go and
+[23:24] write up a full report. It will follow
+[23:26] everything that was asked of it in the
+[23:28] issue and it will write up a full report
+[23:29] and it will leave that as a GitHub
+[23:31] comment and then full report is then
+[23:34] sent to GitHub and then either we can
+[23:36] use this same project manager agent that
+[23:38] we had here or we could do a PRD agent
+[23:41] but tell it to review the report that we
+[23:43] have back and again so this is going to
+[23:45] come back with things like this needs to
+[23:47] be improved you've got a bug here you
+[23:49] need to fix this whatever it may be and
+[23:51] then again we just assign those to dev
+[23:53] agent QA agent merge agent the same as
+[23:55] we have over here and they will work in
+[23:57] parallel on fixing those things. So I
+[24:00] find this to be really good at having a
+[24:02] bit of a self-improving and a hardening
+[24:05] system again all driven by AI. Now
+[24:08] another thing that I'll kind of talk to
+[24:09] you about is I've been looking at
+[24:11] setting up like different department
+[24:13] most people are using cursor claw code
+[24:15] um codeex for development work but now
+[24:19] because of the addition of skills and
+[24:21] everything there you can basically have
+[24:23] a finance department so you can have
+[24:26] your dev department which is what it's
+[24:28] originally made for
+[24:30] which is what we've just been going over
+[24:32] for the past 30 minutes but then for
+[24:33] example mine's an AIdriven hedge fund it
+[24:36] can have a finance department. Maybe you
+[24:38] could also do legal department or or in
+[24:40] marketing you could have different
+[24:42] things like content department and then
+[24:44] we could again using clawed code or
+[24:47] whatever it is you want. I can have like
+[24:48] a quant researcher where I just say like
+[24:51] you know your job is is and I' I have
+[24:53] done this. So I've got a back testing
+[24:55] engineer. I have a a data not a data
+[24:59] engineer a it was a forensic data
+[25:01] analyst
+[25:04] and then I had a anyway this was like a
+[25:07] new department that I set up. So again
+[25:09] it's all done through through codeex and
+[25:11] through warp exactly like this. The only
+[25:14] thing that I'm changing is is the
+[25:16] prompting. So for example like the the
+[25:18] quant researcher his job I've built out
+[25:22] this like database which has 140 sorry
+[25:25] 176,000 learnings using embeddings and
+[25:31] it was basically everything that the AI
+[25:33] agents have have learned I was putting
+[25:35] into into this database a vector
+[25:38] database so that the agents can actually
+[25:40] retrieve from like a shared knowledge
+[25:42] base. So the researcher would basically
+[25:44] pull in what are some things that the
+[25:46] other agents have learned? What is
+[25:48] research that we've done? What do we
+[25:50] know to be true? What do we know to be
+[25:51] false? And he would then use that to
+[25:53] come up and design new back tests. The
+[25:56] back testing engineer, his job was then
+[25:58] to actually run those back tests because
+[26:00] it's quite specific in how it needs to
+[26:01] be set up. The back testing engineer had
+[26:03] a very specific set of instructions and
+[26:05] then the forensic data analysis. His job
+[26:08] was then to actually analyze the back
+[26:10] tests. Look for like every for example
+[26:13] if a back test runs over two years it
+[26:16] would analyze day by day the good days
+[26:18] the bad days what were the conditions on
+[26:20] that particular day? What made it a good
+[26:22] day? Was it down to one particular
+[26:24] stock? Was it that the market was up as
+[26:26] a whole and therefore like our whole
+[26:28] portfolio came came with it. It it goes
+[26:30] through like a 13-stage audit that I
+[26:32] wrote up as well. Also using machine
+[26:34] learning, sklearn, which is scikitlearn
+[26:37] is a Python module that I've been been
+[26:39] working a lot with and really been
+[26:40] enjoying. And then also doing things
+[26:42] like rule mining. Again, I'm not going
+[26:44] to go into it too much in this in this
+[26:47] video. But the the other point is is
+[26:49] that that would have been like
+[26:50] completely out of the rain the realm of
+[26:52] possibilities for me a year ago. But now
+[26:55] due to these tools I'm able to build
+[26:58] such interesting like the things that
+[26:59] I'm able to build have really changed.
+[27:01] So they're the different AI departments
+[27:03] that I've been setting up and then yeah
+[27:05] just a little bit on machine learning
+[27:07] but I think it it's quite technical so
+[27:09] it's not really that interesting for
+[27:11] most people. But yeah if anyone is
+[27:12] technical and playing around with this
+[27:14] stuff I would really suggest you to look
+[27:15] at this. And then the other question I
+[27:17] keep getting is about claot or open
+[27:19] claw. I am using it. I'm not using it
+[27:21] for any dev work. Everything, any
+[27:23] development work that I do is entirely
+[27:25] done through warp. And I pretty much
+[27:28] spend my whole life just using those
+[27:30] applications now. And I'm really happy
+[27:32] with a very like minimal setup. Open
+[27:35] claw. Basically, I translated all of my
+[27:37] notion stuff for it to understand that.
+[27:39] So, it does a morning review and an
+[27:41] evening review with me. It does a weekly
+[27:43] review, a monthly review, a quarterly
+[27:45] review, and a yearly review. But
+[27:46] obviously I haven't actually done any of
+[27:47] those yet because I've only been using
+[27:49] it for about a week and a half. But I do
+[27:52] like the fact that I can do my morning
+[27:54] and evening review entirely through
+[27:56] voice notes over Telegram. I find to be
+[27:58] really useful. So I've been much more
+[28:00] consistent with that. And then I also
+[28:02] have it prompt me kind of nudge me about
+[28:04] habits or or like reminders and and
+[28:06] things like that. So I've not given it
+[28:08] access to everything, but I I was
+[28:10] actually planning to build out something
+[28:12] like similar to it before. not not
+[28:15] nowhere near as advanced as like all the
+[28:17] flexibility that's there, but
+[28:18] specifically like an AI assistant for my
+[28:20] notion system and I did make a video on
+[28:22] that before on that I I built something
+[28:24] with 11 Labs, but OpenClaw has like
+[28:26] solved that problem far better than I
+[28:28] did. I also like that it's it's open
+[28:29] source, so it's just going to see such
+[28:31] rapid improvement because it's got quite
+[28:33] an active developer ecosystem. But yeah,
+[28:36] obviously like again, I don't want to
+[28:38] repeat any stuff that that's like
+[28:40] already out there. It's the thing that I
+[28:41] hate most about this industry is like
+[28:43] everyone's just posting videos about
+[28:45] like this changes everything. The amount
+[28:47] of times I see YouTube thumbnails with
+[28:49] the term this this changes everything. I
+[28:52] I find it find it really annoying. So
+[28:54] like on whatever security concerns and
+[28:56] things like that, you can go and watch
+[28:58] videos from other people. But yeah, I'm
+[29:00] I'm literally just using it like a
+[29:02] little bit here and there as like a
+[29:03] proactive notion assistant. And I really
+[29:05] like to do like the voice notes and
+[29:07] sometimes I will use it as well as part
+[29:09] of like the the PRD workflow that I
+[29:12] showed you here. Again, if I'm out and
+[29:13] about and I can just send a voice note
+[29:15] on on Telegram, I do do really like
+[29:17] that. Finally, just kind of closing
+[29:19] thoughts. I think now is like just the
+[29:21] absolute best time to be alive. For
+[29:23] anyone working in like the techn
+[29:25] technical space, now is like the best
+[29:28] time to be a nerd that's ever been in
+[29:30] history. I think we must see more
+[29:32] innovation now every couple of months
+[29:34] than 99% of humans that ever lived saw
+[29:37] in their entire lifetime. And the fact
+[29:39] that we have like these huge
+[29:42] companies in particular OpenAI and
+[29:45] Anthropic just going head-to-head in
+[29:47] trying to capture market share of these
+[29:49] AI coding tools. I mean, it really
+[29:51] benefits us. Like I said, Codeex has 2x
+[29:55] usage promotion on at the moment, so it
+[29:57] it's just an incredible deal. And then
+[30:00] obviously like Opus 4.6 out last week
+[30:02] and then GPT 5.3 codeex they try to
+[30:05] release on the same day. So they're just
+[30:07] kind of fighting each other but we as
+[30:09] the consumers are the ones who re really
+[30:11] really benefit from that. I think I'll
+[30:14] leave it there. This is like again it's
+[30:16] mostly stuff that I've come up with
+[30:17] myself in terms of the specific workflow
+[30:19] but just pulling from different things.
+[30:21] I do really like spec driven development
+[30:23] and I think it is like really the way to
+[30:25] go. This workflow does change quite a
+[30:27] lot. It's had 10 iterations maybe and I
+[30:30] do change things like every week. I may
+[30:33] look at putting something like open
+[30:34] source on GitHub if people are
+[30:36] interested, if there's enough interest
+[30:38] or if people were willing to kind of
+[30:40] help me maintain a repository or
+[30:42] something because it's not just about
+[30:44] like a one-time commitment. It's about
+[30:46] constantly kind of updating things as I
+[30:48] make changes and so on. Or even perhaps
+[30:50] I would do like a telegram group of like
+[30:52] vibe coders for people to kind of come
+[30:54] together and like share things or
+[30:56] workflows that they're doing. I'm more
+[30:57] than happy to do that of like sharing
+[30:59] information together. Two final points.
+[31:02] Number one, if people were interested in
+[31:04] like a search tool for IG where you
+[31:07] could basically do something like show
+[31:09] me all the users that contain this
+[31:11] specific keyword in the bio, for
+[31:12] example, contain the word of or vibe
+[31:15] coding and they have between 1,000 to
+[31:18] 10,000 followers and they're based in
+[31:20] London. Would people be interested in a
+[31:22] tool like that? Cuz we currently do have
+[31:24] capacity to make something like that
+[31:25] where you would basically be able to
+[31:26] search the whole of IG. For example, you
+[31:29] could use it for finding influencers or
+[31:30] O of creators. Like we can segment by I
+[31:34] mean it's a an AI generated guest but at
+[31:36] like their specific job or based on like
+[31:38] the link that they have in the bio, we
+[31:40] can check if they do YouTube or of
+[31:42] something. So you would basically be
+[31:43] able to filter every user on IG. If
+[31:45] that's interesting to people, just let
+[31:47] me know because it's something I've been
+[31:50] considering looking at building out as
+[31:52] as a SAS. And then the other one would
+[31:54] be a trend finder basically of the whole
+[31:57] of IG. So it would be analyzing every
+[31:59] single post on IG that you can basically
+[32:02] because it basically comes down to like
+[32:03] how much data you're doing. I know that
+[32:05] a lot of people have now built out their
+[32:06] own trend finders based off the videos
+[32:08] that I was doing. But we would
+[32:10] potentially be able to build something
+[32:11] out that would cover billions of posts
+[32:14] that you would get alerts for on
+[32:15] Telegram for any videos that kind of
+[32:17] match your criteria. Again, it can be
+[32:19] based off of keywords, off of location,
+[32:21] off of how big of an account it is, off
+[32:23] of how viral the post is. And you can
+[32:25] use that content for AI repurposing, for
+[32:28] having models copy it, for just
+[32:30] reposting somewhere else, or just for
+[32:32] like commenting on viral posts, which
+[32:35] has been another interesting strategy as
+[32:36] well. Anyway, I'll leave the video
+[32:38] there. Thank you so much for watching.
+[32:40] Take care and have a great
